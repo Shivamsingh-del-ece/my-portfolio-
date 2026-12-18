@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivam Singh | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #071426;
+  color: white;
+}
+
+header {
+  padding: 22px 8%;
+  background: #0b1c32;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #38bdf8;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  padding: 100px 10%;
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin: 15px 0;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  color: #bdcde0;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+section {
+  padding: 60px 10%;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #10243d;
+  border: 1px solid #23415f;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.card p {
+  color: #bdcde0;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0b1c32;
+  color: #bdcde0;
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size: 34px; }
+  header { padding: 18px 5%; }
+  nav a { margin-left: 8px; font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SHIVAM.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>HELLO, I'M</p>
+  <h1>Shivam <span>Singh</span></h1>
+  <h3>Electronics & Communication Engineering Student</h3>
+  <p>
+    Exploring Arduino, Electronics, Digital Systems
+    and Verilog. Learning by building real-world projects.
+  </p>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am an Electronics and Communication Engineering
+      student interested in embedded systems, digital
+      electronics and VLSI technology.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="card">
+    <p>Arduino - Beginner</p>
+    <p>Digital Electronics - Learning</p>
+    <p>Verilog HDL - Learning</p>
+    <p>C Programming - Learning</p>
+    <p>HTML & CSS - Beginner</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="project-grid">
+
+    <div class="card">
+      <h3>Arduino LED Toggle</h3>
+      <p>LED control using a push button.</p>
+    </div>
+
+    <div class="card">
+      <h3>Buzzer Alarm</h3>
+      <p>A beginner Arduino buzzer project.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p>GitHub: Add your GitHub profile link</p>
+    <p>Email: Add your email</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Shivam Singh | Portfolio
+</footer>
+
+</body>
+</html>
